@@ -8,11 +8,11 @@ function ampliar() {
   contenedor.style.margin = "0";
 
   ampliarLienzo.style.width = "100%";
-  ampliarLienzo.style.height = "100%";
+  ampliarLienzo.style.height = "100vh";
   ampliarLienzo.style.backgroundSize = "cover";
   ampliarLienzo.style.backgroundRepeat = "no-repeat";
 
-  btnAmpliar.innerHTML = "Reducir Canvas";
+  btnAmpliar.innerHTML = "Reducir CANVAS";
   btnAmpliar.style.position = "fixed";
   btnAmpliar.style.top = "10px";
   btnAmpliar.style.left = "10px";
@@ -26,42 +26,16 @@ function reducir() {
   contenedor.style.height = "500px";
   contenedor.style.margin = "5vh auto";
 
-  ampliarLienzo.style.width = "100%";
-  ampliarLienzo.style.height = "100%";
+  ampliarLienzo.style.width = "1000px";
+  ampliarLienzo.style.height = "500px";
   ampliarLienzo.style.backgroundSize = "cover";
   ampliarLienzo.style.backgroundRepeat = "no-repeat";
 
-  btnAmpliar.innerHTML = "Ampliar Canvas";
-  btnAmpliar.style.position = "fixed";
-  btnAmpliar.style.top = "0px";
-  btnAmpliar.style.left = "0px";
+  btnAmpliar.innerHTML = "Ampliar CANVAS";
+  btnAmpliar.style.position = "relative";
+  btnAmpliar.style.top = "0";
+  btnAmpliar.style.left = "0";
   btnAmpliar.style.zIndex = "0";
 
   btnAmpliar.setAttribute("onclick", "ampliar()");
 }
-
-// Hacer rectángulo con relleno
-ctx.fillStyle = "blue";
-ctx.fillRect(10, 10, 150, 100);
-
-// Hacer rectángulo sin relleno
-ctx.strokeRect = "red";
-ctx.strokeRect(200, 10, 150, 100);
-
-// Hacer línea
-ctx.beginPath();
-ctx.moveTo(50, 200);
-ctx.lineTo(300, 200);
-ctx.strokeStyle = "green";
-ctx.stroke();
-
-// Hacer círculo
-ctx.beginPath();
-ctx.arc(500, 300, 50, 0, 2 * Math.PI);
-ctx.fillStyle = "yellow";
-ctx.fill();
-
-// Hacer texto
-ctx.font = "30px Arial";
-ctx.fillStyle = "purple";
-ctx.fillText("Hola Canvas", 400, 50);
